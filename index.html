@@ -4,296 +4,392 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#070713">
-    <title>NOVA27 | New Year 2027</title>
+    <title>Christmas Magic</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- BACKGROUND -->
-    <div class="grid-background"></div>
-    <div class="ambient ambient-one"></div>
-    <div class="ambient ambient-two"></div>
+    <!-- INTRO / LOADING SCREEN -->
+    <div class="intro-screen">
+        <div class="intro-content">
+            <div class="impact-ring ring-one"></div>
+            <div class="impact-ring ring-two"></div>
+            <div class="impact-ring ring-three"></div>
 
-    <div class="particles">
-        <i></i><i></i><i></i><i></i><i></i>
-        <i></i><i></i><i></i><i></i><i></i>
-        <i></i><i></i><i></i><i></i><i></i>
-    </div>
-
-    <!-- STARTING LOGO -->
-    <div class="intro">
-        <div class="intro-logo impact-intro">
-            NOVA<span>27</span>
-            <div class="intro-wave"></div>
-            <div class="intro-wave"></div>
-            <div class="intro-wave"></div>
-        </div>
-
-        <div class="intro-line"></div>
-        <p>A NEW YEAR. A NEW UNIVERSE.</p>
-    </div>
-
-    <!-- LOADING SCREEN -->
-    <div class="loading">
-        <div class="loading-logo">NOVA<span>27</span></div>
-        <div class="spinner"></div>
-        <h3>SYSTEM INITIALIZING</h3>
-        <p>PREPARING YOUR 2027 EXPERIENCE</p>
-
-        <div class="progress">
-            <div></div>
-        </div>
-    </div>
-
-    <!-- HEADER -->
-    <header>
-        <div class="brand impact-logo">
-            NOVA<span>27</span>
-            <div class="logo-wave"></div>
-            <div class="logo-wave"></div>
-            <div class="logo-wave"></div>
-        </div>
-
-        <div class="header-status">
-            <span></span> SYSTEM ONLINE
-        </div>
-
-        <nav>
-            <a href="#home">HOME</a>
-            <a href="#future">FUTURE</a>
-            <a href="#celebrate">CELEBRATE</a>
-        </nav>
-    </header>
-
-    <!-- HOME -->
-    <main id="home">
-
-        <div class="left-content">
-
-            <div class="top-label">
-                <span class="pulse"></span>
-                NEW YEAR 2027 • NEW BEGINNINGS
+            <div class="intro-logo">
+                <div class="logo-glow"></div>
+                <span>🎄</span>
             </div>
 
-            <h1>THE FUTURE<br>IS <span>NOW.</span></h1>
+            <h1 class="intro-title">CHRISTMAS <span>MAGIC</span></h1>
+            <p class="intro-subtitle">A LITTLE WORLD FULL OF LOVE AND JOY</p>
+
+            <div class="loading-area">
+                <div class="loading-track">
+                    <div class="loading-progress"></div>
+                </div>
+                <p class="loading-text">PREPARING CHRISTMAS MAGIC...</p>
+            </div>
+
+            <div class="intro-stars">✦ ❄ ✧ ⭐ ✦</div>
+        </div>
+    </div>
+
+    <!-- SCREEN CONTROLS -->
+    <input type="radio" name="screen" id="home" checked>
+    <input type="radio" name="screen" id="cards">
+    <input type="radio" name="screen" id="story">
+    <input type="radio" name="screen" id="wish">
+    <input type="radio" name="screen" id="greeting">
+
+    <div class="snow"></div>
+    <div class="snow snow-two"></div>
+
+    <!-- HOME SCREEN -->
+    <section class="screen home-screen">
+        <div class="welcome-content">
+            <div class="christmas-logo">🎄</div>
+            <p class="small-title">A SEASON OF LOVE AND MAGIC</p>
+
+            <h1>Merry <span>Christmas!</span></h1>
 
             <p class="description">
-                A brand-new year is a fresh opportunity to dream bigger,
-                discover more, and create a future worth remembering.
-                Welcome to 2027.
+                Let the magic of Christmas fill your heart
+                with happiness, peace, and wonderful memories.
             </p>
 
-            <div class="buttons">
-                <a class="primary-btn" href="#future">
-                    DISCOVER 2027 <span>→</span>
-                </a>
+            <label for="cards" class="main-button">
+                ENTER CHRISTMAS WORLD ✨
+            </label>
 
-                <a class="secondary-btn" href="#celebrate">
-                    CELEBRATE NOW
-                </a>
-            </div>
-
-            <div class="mini-info">
-                <div>
-                    <strong>365</strong>
-                    <small>NEW DAYS</small>
-                </div>
-
-                <div>
-                    <strong>∞</strong>
-                    <small>POSSIBILITIES</small>
-                </div>
-
-                <div>
-                    <strong>01</strong>
-                    <small>NEW CHAPTER</small>
-                </div>
-            </div>
-
+            <div class="decorations">❄ ✦ ❄ ✦ ❄</div>
         </div>
-
-        <!-- HOLOGRAM -->
-        <div class="hologram">
-
-            <div class="ring ring-outer"></div>
-            <div class="ring ring-middle"></div>
-            <div class="ring ring-inner"></div>
-
-            <div class="year-display">
-                <small>WELCOME TO</small>
-                <h2>20<span>27</span></h2>
-                <p>THE NEXT CHAPTER</p>
-            </div>
-
-            <span class="holo-star star-one">✦</span>
-            <span class="holo-star star-two">✧</span>
-            <span class="holo-star star-three">✦</span>
-            <span class="holo-star star-four">✧</span>
-
-            <span class="orbit-label label-top">FUTURE MODE</span>
-            <span class="orbit-label label-bottom">LEVEL UP • 2027</span>
-
-        </div>
-
-    </main>
-
-    <!-- DISCOVER / FUTURE -->
-    <section class="future-panel" id="future">
-
-        <div class="panel-header">
-            <span>01 / THE NEXT CHAPTER</span>
-            <span>YOUR FUTURE STARTS HERE</span>
-        </div>
-
-        <h2>MAKE THIS YEAR <span>MATTER.</span></h2>
-
-        <!-- FUTURE CARDS -->
-        <div class="future-items">
-
-            <article class="future-item">
-                <span class="number">01</span>
-                <div class="symbol">✧</div>
-                <h3>DREAM</h3>
-                <p>
-                    Set meaningful goals. Give your ideas room to grow
-                    and believe in what you can become.
-                </p>
-            </article>
-
-            <article class="future-item">
-                <span class="number">02</span>
-                <div class="symbol">⌘</div>
-                <h3>INNOVATE</h3>
-                <p>
-                    Stay curious, learn something new, and turn
-                    challenges into opportunities.
-                </p>
-            </article>
-
-            <article class="future-item">
-                <span class="number">03</span>
-                <div class="symbol">✦</div>
-                <h3>ACHIEVE</h3>
-                <p>
-                    Take small steps every day. Progress is built
-                    through patience, courage, and action.
-                </p>
-            </article>
-
-        </div>
-
-        <!-- 2027 MISSION CHECKLIST -->
-        <div class="mission-box">
-
-            <div class="mission-heading">
-                <span>02 / YOUR 2027 MISSIONS</span>
-                <h3>ACTIVATE YOUR <span>GOALS.</span></h3>
-                <p>Choose the missions you want to accomplish this year.</p>
-            </div>
-
-            <div class="mission-list">
-
-                <label class="mission-option">
-                    <input type="checkbox">
-                    <span class="custom-check"></span>
-                    <span class="mission-text">Learn something new</span>
-                    <small>MISSION 01</small>
-                </label>
-
-                <label class="mission-option">
-                    <input type="checkbox">
-                    <span class="custom-check"></span>
-                    <span class="mission-text">Explore new opportunities</span>
-                    <small>MISSION 02</small>
-                </label>
-
-                <label class="mission-option">
-                    <input type="checkbox">
-                    <span class="custom-check"></span>
-                    <span class="mission-text">Achieve my personal goals</span>
-                    <small>MISSION 03</small>
-                </label>
-
-                <label class="mission-option">
-                    <input type="checkbox">
-                    <span class="custom-check"></span>
-                    <span class="mission-text">Make unforgettable memories</span>
-                    <small>MISSION 04</small>
-                </label>
-
-            </div>
-
-            <p class="mission-footer">
-                ✦ EVERY SMALL STEP COUNTS.
-            </p>
-
-        </div>
-
-        <a class="panel-button" href="#celebrate">
-            CONTINUE TO CELEBRATION →
-        </a>
-
     </section>
 
-    <!-- CELEBRATION -->
-    <section class="celebration-panel" id="celebrate">
+    <!-- CHRISTMAS CARDS SCREEN -->
+    <section class="screen cards-screen">
 
-        <div class="celebration-glow"></div>
+        <div class="floating-star star-one">✦</div>
+        <div class="floating-star star-two">✧</div>
+        <div class="floating-star star-three">❄</div>
+        <div class="floating-star star-four">✦</div>
 
-        <div class="fireworks">
-            <span>✦</span>
-            <span>✧</span>
-            <span>✦</span>
-            <span>✧</span>
-            <span>✦</span>
-            <span>✧</span>
-            <span>✦</span>
-            <span>✧</span>
+        <div class="section-heading">
+            <p class="small-title">✦ A COLLECTION OF CHRISTMAS MAGIC ✦</p>
+            <h1>Unlock the <span>Magic</span></h1>
+            <p>Four little gifts, four beautiful messages. Choose one!</p>
         </div>
 
-        <div class="final-content">
+        <div class="cards-container">
 
-            <p class="final-top">
-                A NEW BEGINNING STARTS TODAY
+            <!-- CARD 1 -->
+            <div class="christmas-card card-love">
+                <div class="card-inside">
+                    <div class="inside-icon">❤️</div>
+                    <p class="inside-label">YOUR SPECIAL MESSAGE</p>
+                    <h2>Spread Love</h2>
+                    <p>
+                        May your heart always be surrounded by people
+                        who make life beautiful. Never stop sharing
+                        your kindness!
+                    </p>
+                    <div class="inside-footer">WITH LOVE ♡</div>
+                </div>
+
+                <input type="checkbox" id="card1">
+                <label for="card1" class="card-cover">
+                    <div class="gift-ribbon"></div>
+                    <div class="cover-content">
+                        <span class="cover-icon">❤️</span>
+                        <h2>LOVE</h2>
+                        <p>A GIFT FOR YOUR HEART</p>
+                        <div class="open-indicator">TAP TO OPEN ↗</div>
+                    </div>
+                    <span class="cover-number">01</span>
+                </label>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="christmas-card card-joy">
+                <div class="card-inside">
+                    <div class="inside-icon">🎁</div>
+                    <p class="inside-label">YOUR SPECIAL MESSAGE</p>
+                    <h2>Choose Happiness</h2>
+                    <p>
+                        May laughter fill your days and may you always
+                        find little reasons to smile, even on difficult days.
+                    </p>
+                    <div class="inside-footer">STAY HAPPY ✨</div>
+                </div>
+
+                <input type="checkbox" id="card2">
+                <label for="card2" class="card-cover">
+                    <div class="gift-ribbon"></div>
+                    <div class="cover-content">
+                        <span class="cover-icon">🎁</span>
+                        <h2>HAPPINESS</h2>
+                        <p>A GIFT FOR YOUR SOUL</p>
+                        <div class="open-indicator">TAP TO OPEN ↗</div>
+                    </div>
+                    <span class="cover-number">02</span>
+                </label>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="christmas-card card-hope">
+                <div class="card-inside">
+                    <div class="inside-icon">⭐</div>
+                    <p class="inside-label">YOUR SPECIAL MESSAGE</p>
+                    <h2>Keep Dreaming</h2>
+                    <p>
+                        Keep believing in yourself. Every new day is
+                        another chance to make your dreams come true.
+                    </p>
+                    <div class="inside-footer">NEVER GIVE UP ⭐</div>
+                </div>
+
+                <input type="checkbox" id="card3">
+                <label for="card3" class="card-cover">
+                    <div class="gift-ribbon"></div>
+                    <div class="cover-content">
+                        <span class="cover-icon">⭐</span>
+                        <h2>HOPE</h2>
+                        <p>A GIFT FOR YOUR FUTURE</p>
+                        <div class="open-indicator">TAP TO OPEN ↗</div>
+                    </div>
+                    <span class="cover-number">03</span>
+                </label>
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="christmas-card card-blessing">
+                <div class="card-inside">
+                    <div class="inside-icon">✨</div>
+                    <p class="inside-label">YOUR SPECIAL MESSAGE</p>
+                    <h2>Count Your Blessings</h2>
+                    <p>
+                        May peace, good health, success, and countless
+                        blessings follow you throughout the coming year.
+                    </p>
+                    <div class="inside-footer">GOD BLESS YOU ✨</div>
+                </div>
+
+                <input type="checkbox" id="card4">
+                <label for="card4" class="card-cover">
+                    <div class="gift-ribbon"></div>
+                    <div class="cover-content">
+                        <span class="cover-icon">✨</span>
+                        <h2>BLESSINGS</h2>
+                        <p>A GIFT FOR YOUR LIFE</p>
+                        <div class="open-indicator">TAP TO OPEN ↗</div>
+                    </div>
+                    <span class="cover-number">04</span>
+                </label>
+            </div>
+
+        </div>
+
+        <div class="cards-note">
+            ✧ Every card holds a little Christmas surprise ✧
+        </div>
+
+        <div class="navigation">
+            <label for="home" class="secondary-button">← BACK</label>
+            <label for="story" class="main-button">
+                READ CHRISTMAS STORY 📖
+            </label>
+        </div>
+    </section>
+
+    <!-- CHRISTMAS STORY SCREEN -->
+    <section class="screen story-screen">
+        <div class="story-container">
+
+            <span class="story-icon">🎄</span>
+            <p class="small-title">A SPECIAL CHRISTMAS MESSAGE</p>
+
+            <h1>A LITTLE CHRISTMAS STORY</h1>
+
+            <p class="story-subtitle">
+                A story of love, hope, and giving
             </p>
 
-            <h1>HAPPY NEW YEAR</h1>
+            <div class="story-box">
+                <h2>✨ The Magic of Christmas ✨</h2>
 
-            <div class="final-year">2027</div>
+                <p>
+                    Once upon a time, in a small and peaceful village,
+                    Christmas was just around the corner. Colorful lights
+                    decorated the streets, beautiful trees sparkled,
+                    and families prepared to celebrate the special day.
+                </p>
 
-            <div class="final-line"></div>
+                <p>
+                    In that village lived a young child who had very
+                    little to give. While everyone exchanged expensive
+                    gifts, the child wondered what meaningful gift
+                    could be shared.
+                </p>
 
-            <p class="final-message">
-                May this year bring you courage to chase your dreams,
-                strength to overcome every challenge, and countless
-                reasons to smile. Make every moment count!
+                <p>
+                    One cold Christmas evening, the child saw a lonely
+                    neighbor sitting outside. With a warm smile, the
+                    child shared a simple meal and spent time talking
+                    with them.
+                </p>
+
+                <p>
+                    The neighbor smiled with happiness. At that moment,
+                    the child realized that Christmas was never about
+                    how expensive a gift could be, but how much love
+                    and kindness came from the heart.
+                </p>
+
+                <h3>❤️ The True Meaning of Christmas</h3>
+
+                <p>
+                    Christmas reminds us that the greatest gifts are
+                    love, kindness, forgiveness, and the joy of being
+                    together. Even the smallest act of kindness can
+                    make someone's Christmas magical.
+                </p>
+
+                <div class="story-ending">
+                    "The best gift of Christmas is a heart that knows how to give."
+                </div>
+            </div>
+
+            <div class="navigation">
+                <label for="cards" class="secondary-button">
+                    ← BACK TO CARDS
+                </label>
+
+                <label for="wish" class="main-button">
+                    CONTINUE TO WISH →
+                </label>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- WISH SCREEN -->
+    <section class="screen wish-screen">
+        <div class="wish-container">
+
+            <div class="wish-icon">🌟</div>
+            <p class="small-title">SOMETHING SPECIAL FOR CHRISTMAS</p>
+
+            <h1>Make a <span>Wish</span></h1>
+
+            <p class="description">
+                Close your eyes, think of something wonderful,
+                and write your Christmas wish below.
+            </p>
+
+            <div class="wish-box">
+
+                <textarea
+                    id="wishInput"
+                    maxlength="300"
+                    placeholder="Write your Christmas wish here..."
+                ></textarea>
+
+                <div class="wish-bottom">
+                    <span>300 CHARACTERS MAX</span>
+                    <span>MADE WITH LOVE ♡</span>
+                </div>
+
+                <input type="checkbox" id="wishPopup">
+
+                <label for="wishPopup" class="submit-button">
+                    SUBMIT MY WISH ✨
+                </label>
+
+                <!-- POPUP -->
+                <div class="popup-overlay">
+                    <div class="popup-box">
+
+                        <div class="popup-icon">🎁</div>
+
+                        <p class="small-title">
+                            A LITTLE CHRISTMAS MAGIC
+                        </p>
+
+                        <h2>Wish Received!</h2>
+
+                        <p>
+                            Your Christmas wish has been sent to the stars! ✨
+                        </p>
+
+                        <p>
+                            May your heart be filled with happiness,
+                            love, and countless blessings.
+                        </p>
+
+                        <div class="popup-decoration">
+                            ❄ ✦ 🎄 ✦ ❄
+                        </div>
+
+                        <label for="wishPopup" class="popup-close">
+                            CLOSE
+                        </label>
+
+                        <label for="greeting" class="popup-continue">
+                            CONTINUE 🎄
+                        </label>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="navigation">
+                <label for="story" class="secondary-button">
+                    ← BACK TO STORY
+                </label>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FINAL GREETING SCREEN -->
+    <section class="screen greeting-screen">
+
+        <div class="firework firework-one">✦</div>
+        <div class="firework firework-two">✧</div>
+        <div class="firework firework-three">✦</div>
+
+        <div class="greeting-content">
+
+            <div class="final-tree">🎄</div>
+
+            <p class="small-title">
+                THE MAGIC OF CHRISTMAS IS HERE
+            </p>
+
+            <h1>Merry <span>Christmas!</span></h1>
+
+            <h2>May Your Wishes Come True</h2>
+
+            <p class="description">
+                May this Christmas bring warmth to your home,
+                happiness to your heart, and endless blessings
+                to your life.
             </p>
 
             <div class="final-decoration">
-                <span>✦</span>
-                <span>🎆</span>
-                <span>✧</span>
-                <span>🎉</span>
-                <span>✦</span>
+                🎁 ⭐ ❄ ❤️ ❄ ⭐ 🎁
             </div>
 
-            <p class="final-signature">
-                WELCOME TO YOUR NEXT CHAPTER
+            <p class="final-message">
+                With love and warm wishes,<br>
+                <strong>Have a Magical Christmas!</strong>
             </p>
 
-            <a href="#home" class="back-start">
-                ↑ BACK TO START
-            </a>
+            <label for="home" class="main-button">
+                BACK TO START
+            </label>
 
         </div>
-
-        <footer>
-            <span>NOVA27</span>
-            <p>NEW YEAR • NEW POSSIBILITIES</p>
-            <span>© 2027</span>
-        </footer>
-
     </section>
 
 </body>
